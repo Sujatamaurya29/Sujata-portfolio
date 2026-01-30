@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaquerries.css" />
+
+    <title>Personal Portfolio</title>
+</head>
+
+<body>
+    <nav id="desktop-nav">
+        <div class="logo">Sujata Maurya</div>
+        <div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Expericence</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <nav id="hamburger-nav">
+        <div class="logo">Sujata Maurya</div>
+        <div class="hamburger-menu">
+            <div class="hamburger-icon" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu-links">
+                <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                <li><a href="#experience" onclick="toggleMenu()">Expericence</a></li>
+                <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+                <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+            </div>
+        </div>
+    </nav>
+    <section id="profile">
+        <div class="section-pic-container">
+            <img src="sujata.jpg" class="img" alt="Sujata Maurya Profile Pic" />
+        </div>
+        <div class="section-text">
+            <p class="section-text-p1">Hello I'm</p>
+            <h1 class="title">Sujata Maurya</h1>
+            <p class="section-text-p2">Full Stack Developer</p>
+            <div class="btn-container">
+                <button class="btn btn-color-2" onclick="window.open('SUJATA NEW RESUME.pdf')">
+          Download CV
+        </button>
+                <button class="btn btn-color-1" onclick="location.href='#contact'">
+          Contact Info
+        </button>
+            </div>
+            <div id="socials-container">
+                <img src="linkedin.png" alt="My-Linkedin Profile" class="icon" onclick="location.href='https://www.linkedin.com/in/sujatamaurya88/'" />
+                <img src="github.png" alt="My-Github-Profile" class="icon" onclick="location.href='https://github.com/Sujatamaurya29'" />
+            </div>
+        </div>
+    </section>
+    <section id="about">
+        <p class="section-text-p1">Get to know more</p>
+        <h1 class="title">About me</h1>
+        <div class="section-container">
+            <div class="section-pic-container">
+                <img src="sujata.jpg" alt="Profile Pic" class="about-pic" />
+            </div>
+            <div class="about-details-container">
+                <div class="about-containers">
+                    <div class="details-container">
+                        <img src="experience.png" alt="Expericence-icon" class="icon" />
+                        <h3>Expericence</h3>
+                        <p>Student <br />Frontend Development</p>
+                    </div>
+                    <div class="details-container">
+                        <img src="education.png" alt="education-icon" class="icon" />
+                        <h3>Education</h3>
+                        <p>B Tech Computer Science Engineering</p>
+                    </div>
+                </div>
+                <div class="text-container">
+                    <p>
+                        I'm a passionate web developer with a keen eye for design and a flair for creating seamless, user-friendly digital experiences. With a strong foundationin front-end and back-end technologies,I specialize in turning ideas into beautifully crafted website
+                        and web applications.
+                </div>
+            </div>
+        </div>
+        <img src="arrow.png" alt="arrow" class="icon arrow" onclick="location.href='./#experience'" />
+    </section>
+    <section id="experience">
+        <p class="section-text-p1">Explore My</p>
+        <h1 class="title">Experience</h1>
+        <div class="experience-details-container">
+            <div class="about-containers">
+                <div class="details-container">
+                    <h2 class="experience-sub-title">Frontend Development</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="checkmark.png" alt="Expericence-icon" class="icon" />
+                            <div>
+                                <h3>HTML</h3>
+                                <p>Experienced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="checkmark.png" alt="Expericence-icon" class="icon" />
+                            <div>
+                                <h3>CSS</h3>
+                                <p>Experienced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="checkmark.png" alt="Expericence-icon" class="icon" />
+                            <div>
+                                <h3>JavaScript</h3>
+                                <p>Experienced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="checkmark.png" alt="Expericence-icon" class="icon" />
+                            <div>
+                                <h3>C</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="details-container">
+                    <h2 class="experience-sub-title">Backend Development</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="checkmark.png" alt="Expericence-icon" class="icon" />
+                            <div>
+                                <h3>SQL</h3>
+                                <p>Basic</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="checkmark.png" alt="Expericence-icon" class="icon" />
+                            <div>
+                                <h3>Node.js</h3>
+                                <p>Basic</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="checkmark.png" alt="Expericence-icon" class="icon" />
+                            <div>
+                                <h3>Python</h3>
+                                <p>Expericenced</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="checkmark.png" alt="Expericence-icon" class="icon" />
+                            <div>
+                                <h3>Java</h3>
+                                <p>Expericenced</p>
+                            </div>
+                        </article>
+                        <!--<article>
+              <img src="checkmark.png" alt="Expericence-icon" class="icon" />
+              <div>
+                <h3>Express.js</h3>
+                <p>Basic</p>
+              </div> 
+            </article>-->
+                        <article>
+                            <img src="checkmark.png" alt="Expericence-icon" class="icon" />
+                            <div>
+                                <h3>Git</h3>
+                                <p>Experienced</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <img src="arrow.png" alt="arrow" class="icon arrow" onclick="location.href='./#contact'" />
+    </section>
+    <section id="projects">
+        <p class="section-text-p1">Browse My Recent</p>
+        <h1 class="title">Projects</h1>
+        <div class="experience-details-container">
+            <div class="about-containers">
+                <div class="details-container color-container">
+                    <div class="article-container">
+                        <img src="project-1.png" alt="Project 1" class="project-img" />
+                    </div>
+                    <h2 class="experience-subtitle project-title">Project One</h2>
+                    <div class="btn-container">
+                        <button class="btn btn-color-2 project-btn" onclick="location.href='https:// github.com'">
+              Github
+            </button>
+                        <button class="btn btn-color-2 project-btn" onclick="location.href='https:// github.com'">
+              Live Demo
+            </button>
+                    </div>
+                </div>
+                <div class="details-container color-container">
+                    <div class="article-container">
+                        <img src="project-2.jpeg" alt="Project 2" class="project-img" />
+                    </div>
+                    <h2 class="experience-subtitle project-title">Project Two</h2>
+                    <div class="btn-container">
+                        <button class="btn btn-color-2 project-btn" onclick="location.href='https:// github.com'">
+              Github
+            </button>
+                        <button class="btn btn-color-2 project-btn" onclick="location.href='https://app.netlify.com/sites/unrivaled-cactus-ca9ebe/deploys/66af63ac95b5977ac5e46cf6'">
+              Live Demo
+            </button>
+                    </div>
+                </div>
+                <div class="details-container color-container">
+                    <div class="article-container">
+                        <img src="project-3.jpeg" alt="Project 3" class="project-img" />
+                    </div>
+                    <h2 class="experience-subtitle project-title">Project Three</h2>
+                    <div class="btn-container">
+                        <button class="btn btn-color-2 project-btn" onclick="location.href='https:// github.com'">
+              Github
+            </button>
+                        <button class="btn btn-color-2 project-btn" onclick="location.href='https:// github.com'">
+              Live Demo
+            </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <img src="arrow.png" alt="arrow" class="icon arrow" onclick="location.href='./#contact'" />
+    </section>
+    <section id="contact">
+        <p class="section-text-p1">Get in touch</p>
+        <h1 class="title">Contact Me</h1>
+        <div class="contact-info-upper-container">
+            <div class="contact-info-container">
+                <img src="email.png" alt="email-icon" class="icon contact-icon    email-icon">
+                <p><a href="mailto:sudhirsheat@gmail.com">sm4475520@gmail.com</a></p>
+            </div>
+            <div class="contact-info-container">
+                <img src="linkedin.png" alt="linkedin-icon" class="icon contact-icon">
+                <p><a href="https://www.linkedin.com/in/sujatamaurya88/">Linkedin</a></p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <nav class="footer">
+            <div class="nav-links-container">
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Expericence</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <p>Copyright&#169 2024 Sujata Maurya. All rights reserved</p>
+            </div>
+        </nav>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
